@@ -610,7 +610,7 @@ IANA is requested to register the CWT claims defined in {{claims}} in the
 
 [[ Note to the RFC Editor:  Please remove this instruction to IANA following successful IANA registrations.
 
-In case any of the suggested code points would have been claimed by the time the IESG approves the document for publication as an RFC, IANA is asked to assign Claim Key values from the 170-256 range.
+In case any of the suggested code points would have been claimed by the time the IESG approves the document for publication as an RFC, IANA is asked to assign Claim Key values from the 170-255 range.
 ]]
 
 --- back
