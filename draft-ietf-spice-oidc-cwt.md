@@ -640,6 +640,11 @@ David Waite.
 # Document History
 {: numbered="false"}
 
+-08
+
+* Change requested IANA range from 170-256 to 170-255
+* Change "change controller" from IETF to IESG
+
 -07
 
 * Clarified description of omitting the year in a birthdate claim.
