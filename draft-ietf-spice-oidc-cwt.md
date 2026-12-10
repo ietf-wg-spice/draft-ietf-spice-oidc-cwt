@@ -111,7 +111,7 @@ Claim Value Type(s):
 : text string
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -135,7 +135,7 @@ Claim Value Type(s):
 : text string
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -159,7 +159,7 @@ Claim Value Type(s):
 : text string
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -183,7 +183,7 @@ Claim Value Type(s):
 : text string
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -207,7 +207,7 @@ Claim Value Type(s):
 : text string
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -231,7 +231,7 @@ Claim Value Type(s):
 : text string
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -255,7 +255,7 @@ Claim Value Type(s):
 : text string
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -279,7 +279,7 @@ Claim Value Type(s):
 : text string
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -303,7 +303,7 @@ Claim Value Type(s):
 : text string
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -327,7 +327,7 @@ Claim Value Type(s):
 : text string
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -354,7 +354,7 @@ Claim Value Type(s):
 : bool
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -378,7 +378,7 @@ Claim Value Type(s):
 : text string
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -406,7 +406,7 @@ Claim Value Type(s):
 : text string
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -430,7 +430,7 @@ Claim Value Type(s):
 : text string
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -454,7 +454,7 @@ Claim Value Type(s):
 : text string
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -478,7 +478,7 @@ Claim Value Type(s):
 : text string
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -506,7 +506,7 @@ Claim Value Type(s):
 : bool
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -530,7 +530,7 @@ Claim Value Type(s):
 : map
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
@@ -572,7 +572,7 @@ Claim Value Type(s):
 : integer or finite floating-point number
 
 Change Controller:
-: IETF
+: IESG
 
 Specification Document(s):
 : Section 5.1 of {{OpenID.Core}}
